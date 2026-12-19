@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="faZ-4v-hbT">
+    <device id="retina6_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="Map view configurations" minToolsVersion="14.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="YardMap" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="center" axis="vertical" distribution="equalSpacing" spacing="34" translatesAutoresizingMaskIntoConstraints="NO" id="T4G-3f-9Ng">
+                                <rect key="frame" x="44" y="239" width="352" height="573"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="f7E-jd-eqI">
+                                        <rect key="frame" x="0.0" y="0.0" width="352" height="232.66666666666666"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="wIN-NK-Iyo">
+                                        <rect key="frame" x="0.0" y="266.66666666666674" width="352" height="306.33333333333326"/>
+                                        <subviews>
+                                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillProportionally" alignment="center" spacing="44" translatesAutoresizingMaskIntoConstraints="NO" id="Azz-PN-Ds6">
+                                                <rect key="frame" x="0.0" y="0.0" width="352" height="306.33333333333331"/>
+                                                <subviews>
+                                                    <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="6" translatesAutoresizingMaskIntoConstraints="NO" id="wc8-fG-ovC">
+                                                        <rect key="frame" x="22.333333333333343" y="0.0" width="307.33333333333326" height="74.666666666666671"/>
+                                                        <subviews>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="sxa-zT-YYx">
+                                                                <rect key="frame" x="0.0" y="0.0" width="307.33333333333331" height="34.333333333333336"/>
+                                                                <subviews>
+                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="2aJ-CW-HSI">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="149.66666666666666" height="34.333333333333336"/>
+                                                                        <buttonConfiguration key="configuration" style="filled" title="Start Outer Walk"/>
+                                                                        <connections>
+                                                                            <action selector="startOuter:" destination="BYZ-38-t0r" eventType="touchUpInside" id="fcO-Pv-MmG"/>
+                                                                        </connections>
+                                                                    </button>
+                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OVd-or-3Ki">
+                                                                        <rect key="frame" x="157.66666666666669" y="0.0" width="149.66666666666669" height="34.333333333333336"/>
+                                                                        <state key="normal" title="Button"/>
+                                                                        <buttonConfiguration key="configuration" style="filled" title="End Outer Walk"/>
+                                                                        <connections>
+                                                                            <action selector="stopOuter:" destination="BYZ-38-t0r" eventType="touchUpInside" id="t06-UK-VLS"/>
+                                                                        </connections>
+                                                                    </button>
+                                                                </subviews>
+                                                            </stackView>
+                                                            <stackView opaque="NO" contentMode="scaleToFill" spacing="8" translatesAutoresizingMaskIntoConstraints="NO" id="9oa-na-XZI">
+                                                                <rect key="frame" x="0.0" y="40.333333333333314" width="307.33333333333331" height="34.333333333333343"/>
+                                                                <subviews>
+                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vUF-52-0Je">
+                                                                        <rect key="frame" x="0.0" y="0.0" width="149.66666666666666" height="34.333333333333336"/>
+                                                                        <state key="normal" title="Button"/>
+                                                                        <buttonConfiguration key="configuration" style="filled" title="Start Inner Walk"/>
+                                                                        <connections>
+                                                                            <action selector="startInner:" destination="BYZ-38-t0r" eventType="touchUpInside" id="DxV-Qh-PUn"/>
+                                                                        </connections>
+                                                                    </button>
+                                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ede-jo-xI2">
+                                                                        <rect key="frame" x="157.66666666666669" y="0.0" width="149.66666666666669" height="34.333333333333336"/>
+                                                                        <state key="normal" title="Button"/>
+                                                                        <buttonConfiguration key="configuration" style="filled" title="End Inner Walk"/>
+                                                                        <connections>
+                                                                            <action selector="stopInner:" destination="BYZ-38-t0r" eventType="touchUpInside" id="vSu-Ar-5A0"/>
+                                                                        </connections>
+                                                                    </button>
+                                                                </subviews>
+                                                            </stackView>
+                                                        </subviews>
+                                                    </stackView>
+                                                    <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="lEP-6r-ZbA">
+                                                        <rect key="frame" x="82" y="118.66666666666669" width="188" height="32"/>
+                                                        <segments>
+                                                            <segment title="Feet"/>
+                                                            <segment title="Meters"/>
+                                                            <segment title="Acres"/>
+                                                        </segments>
+                                                        <connections>
+                                                            <action selector="unitChanged:" destination="BYZ-38-t0r" eventType="valueChanged" id="2XZ-xs-RoL"/>
+                                                        </connections>
+                                                    </segmentedControl>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Y2H-y7-xtS">
+                                                        <rect key="frame" x="57" y="193.66666666666669" width="238" height="34.333333333333343"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="Calculate Area and Distance"/>
+                                                        <connections>
+                                                            <action selector="calculateAndGoToSummary:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Axl-RH-WXk"/>
+                                                            <segue destination="bIc-TL-X0Q" kind="show" identifier="showSummary" id="c1t-Zn-cme"/>
+                                                        </connections>
+                                                    </button>
+                                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kXs-rX-iYI">
+                                                        <rect key="frame" x="142.33333333333334" y="271.99999999999994" width="67.333333333333343" height="34.333333333333314"/>
+                                                        <state key="normal" title="Button"/>
+                                                        <buttonConfiguration key="configuration" style="filled" title="Reset"/>
+                                                        <connections>
+                                                            <action selector="reset:" destination="BYZ-38-t0r" eventType="touchUpInside" id="PRN-2h-eam"/>
+                                                        </connections>
+                                                    </button>
+                                                </subviews>
+                                            </stackView>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="wIN-NK-Iyo" firstAttribute="top" secondItem="f7E-jd-eqI" secondAttribute="bottom" constant="34.000000000000085" id="vdy-hf-9ko"/>
+                                </constraints>
+                            </stackView>
+                            <mapView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="top" showsUserLocation="YES" pitchButtonVisibility="adaptive" showsUserTrackingButton="YES" translatesAutoresizingMaskIntoConstraints="NO" id="s3Q-RJ-XGb">
+                                <rect key="frame" x="44" y="155" width="352" height="349"/>
+                                <standardMapConfiguration key="preferredConfiguration"/>
+                            </mapView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="s3Q-RJ-XGb" firstAttribute="leading" secondItem="T4G-3f-9Ng" secondAttribute="leading" id="6VD-T7-lVR"/>
+                            <constraint firstItem="s3Q-RJ-XGb" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="VIr-kl-uLs"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="T4G-3f-9Ng" secondAttribute="bottom" constant="76" id="WZf-bS-GsG"/>
+                            <constraint firstItem="T4G-3f-9Ng" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="71" id="fkR-P2-pxG"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="s3Q-RJ-XGb" secondAttribute="bottom" constant="384" id="kOx-sy-85U"/>
+                            <constraint firstItem="s3Q-RJ-XGb" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="44" id="sfs-vb-1Zi"/>
+                            <constraint firstItem="s3Q-RJ-XGb" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="topMargin" constant="-13" id="ub4-lS-8YN"/>
+                            <constraint firstItem="s3Q-RJ-XGb" firstAttribute="trailing" secondItem="T4G-3f-9Ng" secondAttribute="trailing" id="zkj-yy-vtJ"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="4HD-Lr-Gaz"/>
+                    <connections>
+                        <outlet property="mapView" destination="s3Q-RJ-XGb" id="DYo-SI-XkJ"/>
+                        <outlet property="unitSegment" destination="lEP-6r-ZbA" id="yMz-oe-teP"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1986.818181818182" y="3.1380753138075317"/>
+        </scene>
+        <!--Summary View Controller-->
+        <scene sceneID="ZJk-IQ-JK8">
+            <objects>
+                <viewController wantsFullScreenLayout="YES" id="bIc-TL-X0Q" customClass="SummaryViewController" customModule="YardMap" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="center" id="D5t-l6-FHJ">
+                        <rect key="frame" x="0.0" y="0.0" width="440" height="956"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="equalCentering" alignment="center" spacing="72" translatesAutoresizingMaskIntoConstraints="NO" id="GAt-As-bo1">
+                                <rect key="frame" x="187" y="310" width="66" height="20.333333333333314"/>
+                            </stackView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Distance" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PdH-Xm-1va">
+                                <rect key="frame" x="165" y="402" width="217" height="20"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Area" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aWl-Mp-wXB">
+                                <rect key="frame" x="165" y="310" width="35.333333333333343" height="20.333333333333332"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="aEn-V0-Jn0"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="aWl-Mp-wXB" firstAttribute="leading" secondItem="aEn-V0-Jn0" secondAttribute="leading" constant="165" id="2FR-gI-ub4"/>
+                            <constraint firstItem="aWl-Mp-wXB" firstAttribute="top" secondItem="aEn-V0-Jn0" secondAttribute="top" constant="142" id="LiO-VC-YCI"/>
+                            <constraint firstItem="aWl-Mp-wXB" firstAttribute="leading" secondItem="PdH-Xm-1va" secondAttribute="leading" id="Psr-J9-0ag"/>
+                            <constraint firstItem="PdH-Xm-1va" firstAttribute="top" secondItem="aWl-Mp-wXB" secondAttribute="bottom" constant="71.666666666666686" id="atD-JC-8V8"/>
+                            <constraint firstItem="aEn-V0-Jn0" firstAttribute="trailing" secondItem="PdH-Xm-1va" secondAttribute="trailing" constant="58" id="cQ0-uP-2MX"/>
+                            <constraint firstItem="aWl-Mp-wXB" firstAttribute="bottom" secondItem="GAt-As-bo1" secondAttribute="bottom" id="ckV-LT-rZi"/>
+                            <constraint firstItem="GAt-As-bo1" firstAttribute="centerX" secondItem="D5t-l6-FHJ" secondAttribute="centerX" id="jg6-PX-k7K"/>
+                            <constraint firstItem="GAt-As-bo1" firstAttribute="leading" secondItem="aEn-V0-Jn0" secondAttribute="leading" constant="187" id="mek-hQ-WFy"/>
+                            <constraint firstItem="aWl-Mp-wXB" firstAttribute="top" secondItem="GAt-As-bo1" secondAttribute="top" id="pf3-Op-OSc"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="1Rb-Mv-Wqe"/>
+                    <connections>
+                        <outlet property="summaryAreaLabel" destination="aWl-Mp-wXB" id="i6p-6h-e3F"/>
+                        <outlet property="summaryDistanceLabel" destination="PdH-Xm-1va" id="qpw-oh-aDd"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="7fj-Sx-eL3" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2736.818181818182" y="2.510460251046025"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="uob-DM-LK7">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="faZ-4v-hbT" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="7xo-0W-6fi">
+                        <rect key="frame" x="0.0" y="124" width="440" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="WKQ-yM-hpX"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="04W-zs-mYo" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1063.3587786259541" y="3.5211267605633805"/>
+        </scene>
+    </scenes>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
